@@ -18,7 +18,7 @@ jobs:
         uses: actions/setup-dotnet@v6.0.0
       
       - name: Setup Node.js
-        uses: actions/setup-node@v7.0.0
+        uses: actions/setup-node@v7.1.0
         with:
           node-version: 'lts/*'
       
@@ -31,7 +31,7 @@ jobs:
         working-directory: Meziantou.OnlineVideoPlayer
       
       - name: Log in to Docker
-        uses: docker/login-action@v4.6.0
+        uses: docker/login-action@v4.8.0
         with:
           registry: ghcr.io
           username: ${{ github.actor }}
